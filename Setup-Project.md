@@ -1,19 +1,19 @@
 Welcome to the TakeAHike wiki!
 
-### Installation
+# Installation
 
-## Needs
+### Needs
 * node
-## Install
+### Install
 * npm install -g grunt-cli
 * npm install
 
-### Running
+## Running
 
-## First time to create dist and development folders
+### First time to create dist and development folders
 * grunt dist
 
-## Everytime
+### Everytime
 * grunt watch
 
 
