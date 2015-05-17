@@ -10,10 +10,10 @@ Welcome to the TakeAHike wiki!
 
 ### Running
 
-## if it is first time
+## First time to create dist and development folders
 * grunt dist
 
-##everytime
+## Everytime
 * grunt watch
 
 
