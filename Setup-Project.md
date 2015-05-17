@@ -4,6 +4,7 @@ Welcome to the TakeAHike wiki!
 
 ### Needs
 * node
+
 ### Install
 * npm install -g grunt-cli
 * npm install
