@@ -15,6 +15,6 @@ Welcome to the TakeAHike wiki!
 * grunt dist
 
 ### Everytime
-* grunt watch
+* grunt serve
 
 
